@@ -11,3 +11,12 @@ Development Process
 * Share milestones with the client to show that progress is being made
 * Finalize testing and finalize the product
 * Final deployment with documentation and troubleshooting
+
+
+Comment Format:
+/*
+ Purpose: (Ex. This method is used to grab the list of users in the table)
+ Last Date Modified: (MM/DD)
+ Tested: (True / False)
+ Explanation: (If needed write what it is doing, if it is a simple method there is no need)
+*/
