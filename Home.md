@@ -14,9 +14,9 @@ Development Process
 
 
 Comment Format:
-/*
- Purpose: (Ex. This method is used to grab the list of users in the table)
- Last Date Modified: (MM/DD)
- Tested: (True / False)
- Explanation: (If needed write what it is doing, if it is a simple method there is no need)
-*/
+`/*`
+ `Purpose: (Ex. This method is used to grab the list of users in the table)`
+ `Last Date Modified: (MM/DD)`
+ `Tested: (True / False)`
+ `Explanation: (If needed write what it is doing, if it is a simple method there is no need)`
+`*/`
